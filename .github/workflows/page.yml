@@ -1,0 +1,35 @@
+name: render-dev-stats-page
+
+on:
+  push:
+    paths:
+      - 'dev_stats.json'
+      - 'history.json'
+      - 'stats_config.json'
+      - 'scripts/gen_page.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Render page from existing stats
+        run: python scripts/gen_page.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "ODDSTEP"
+          git config user.email "123931843+ODDSTEP@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: 同步开发数据展示页"
+            git push
+          fi

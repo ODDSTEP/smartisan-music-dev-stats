@@ -1,0 +1,14 @@
+{
+  "project": "锤子音乐 SmartisanMusic-Revived",
+  "repo_url": "https://github.com/ODDSTEP/SmartisanMusic-Revived",
+  "stats_repo_url": "https://github.com/ODDSTEP/smartisan-music-dev-stats",
+  "page_url": "https://oddstep.github.io/smartisan-music-dev-stats/",
+  "icon": "assets/icon.png",
+  "icon_alt": "锤子音乐",
+  "code_label": "行 Kotlin/Java 代码",
+  "version_label": "个版本迭代",
+  "feedback_label": "条用户反馈",
+  "tool_calls_label": "次工具调用",
+  "version_short": "版本迭代",
+  "feedback_short": "用户反馈"
+}

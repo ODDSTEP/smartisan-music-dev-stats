@@ -1,0 +1,236 @@
+[
+  {
+    "updated": "2026-12-06 03:10",
+    "days": "47.6",
+    "active_days": "39",
+    "code_lines": "82346",
+    "versions": "121",
+    "feedback": "807",
+    "tool_calls": "23715"
+  },
+  {
+    "updated": "2026-12-06 04:50",
+    "days": "47.7",
+    "active_days": "39",
+    "code_lines": "82570",
+    "versions": "123",
+    "feedback": "812",
+    "tool_calls": "23715"
+  },
+  {
+    "updated": "2026-12-06 06:15",
+    "days": "47.7",
+    "active_days": "39",
+    "code_lines": "82651",
+    "versions": "124",
+    "feedback": "818",
+    "tool_calls": "23715"
+  },
+  {
+    "updated": "2026-12-06 10:05",
+    "days": "47.7",
+    "active_days": "39",
+    "code_lines": "82651",
+    "versions": "125",
+    "feedback": "818",
+    "tool_calls": "23715"
+  },
+  {
+    "updated": "2026-12-06 20:05",
+    "days": "47.7",
+    "active_days": "39",
+    "code_lines": "82651",
+    "versions": "126",
+    "feedback": "818",
+    "tool_calls": "23715"
+  },
+  {
+    "updated": "2026-12-06 22:40",
+    "days": "48.4",
+    "active_days": "39",
+    "code_lines": "84160",
+    "versions": "126",
+    "feedback": "825",
+    "tool_calls": "23848"
+  },
+  {
+    "updated": "2026-12-07 00:30",
+    "days": "48.4",
+    "active_days": "40",
+    "code_lines": "84294",
+    "versions": "127",
+    "feedback": "832",
+    "tool_calls": "24177"
+  },
+  {
+    "updated": "2026-12-07 01:45",
+    "days": "48.5",
+    "active_days": "40",
+    "code_lines": "84550",
+    "versions": "128",
+    "feedback": "834",
+    "tool_calls": "24321"
+  },
+  {
+    "updated": "2026-12-07 03:15",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84628",
+    "versions": "129",
+    "feedback": "836",
+    "tool_calls": "24447"
+  },
+  {
+    "updated": "2026-12-07 04:18",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84871",
+    "versions": "129",
+    "feedback": "843",
+    "tool_calls": "24558"
+  },
+  {
+    "updated": "2026-12-07 04:32",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84873",
+    "versions": "130",
+    "feedback": "844",
+    "tool_calls": "24579"
+  },
+  {
+    "updated": "2026-12-07 05:12",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84907",
+    "versions": "131",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-07 06:49",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84907",
+    "versions": "132",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-07 07:13",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84907",
+    "versions": "133",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-07 08:16",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "84907",
+    "versions": "134",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-08 00:25",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "85120",
+    "versions": "135",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-08 03:02",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "86328",
+    "versions": "136",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-08 10:05",
+    "days": "48.6",
+    "active_days": "40",
+    "code_lines": "87153",
+    "versions": "137",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-08 17:05",
+    "days": "50.1",
+    "active_days": "40",
+    "code_lines": "88152",
+    "versions": "138",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-09 01:05",
+    "days": "50.5",
+    "active_days": "40",
+    "code_lines": "88388",
+    "versions": "139",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-10 15:44",
+    "days": "52.1",
+    "active_days": "40",
+    "code_lines": "88465",
+    "versions": "140",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-10 21:55",
+    "days": "52.3",
+    "active_days": "40",
+    "code_lines": "89318",
+    "versions": "141",
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-11 00:28",
+    "days": 52.4,
+    "active_days": "40",
+    "code_lines": "89519",
+    "versions": 142,
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-13 21:32",
+    "days": 55.3,
+    "active_days": "40",
+    "code_lines": "89548",
+    "versions": 143,
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-19 18:00",
+    "days": 61.2,
+    "active_days": 41,
+    "code_lines": "90115",
+    "versions": 144,
+    "feedback": "850",
+    "tool_calls": "24697"
+  },
+  {
+    "updated": "2026-12-19 22:22",
+    "days": 61.2,
+    "active_days": 41,
+    "code_lines": "90447",
+    "versions": 146,
+    "feedback": "850",
+    "tool_calls": "24697"
+  }
+]
