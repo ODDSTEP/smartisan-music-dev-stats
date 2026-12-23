@@ -7,7 +7,7 @@ App 启动时会先显示内置数据（离线也有内容），随后从此仓�
 ## 数据文件
 
 - `dev_stats.json`：6 个统计卡的数字 + 数据截止时间（锤子音乐 App 设置页线上取数，口径保持不变）。
-- `history.json`：从本仓库历次提交中的 `dev_stats.json` 提取的真实历史快照（26 条，不含指标缺失条目）。
+- `history.json`：从本仓库历次提交中的 `dev_stats.json` 提取的真实历史快照（27 条，不含指标缺失条目）。
 - `index.html`：开发数据展示页（在线版：https://oddstep.github.io/smartisan-music-dev-stats/ ），风格与 LyricForge-dev-stats 一致。
 
 ## 口径
